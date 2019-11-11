@@ -44,6 +44,6 @@ The FTC control system software has built-in support for two computer vision tec
 <p align="center">TensorFlow can be taught to distinguish between similar looking objects.<p>
 
 ### Which Should I Use?
-The choice of using TensorFlow Lite or Vuforia can depend on the best results based on distance, lighting, accuracy, camera placement and other factors.
+The choice of whether to use TensorFlow Lite or Vuforia will be influenced by factors such as distance-to-target, lighting, accuracy required, camera placement and etc..  
 
-In the 2019-2020 challenge, the Skystone game element can be identified and tracked using either technology.  Vuforia requires that the 2D image target on the face of the Skystone be visible for detection and tracking.  TensorFlow can also recognize Stones in the 2019-2020 challenge in addition to the Skystone elements.
+In the 2019-2020 challenge, the Skystone game element can be identified and tracked using either technology.  Vuforia requires that the 2D image target on the face of the Skystone be visible for detection and tracking.  TensorFlow can also recognize Stones in the 2019-2020 challenge in addition to the Skystone elements.  Either can be used to identify and track Skystones during a match.
