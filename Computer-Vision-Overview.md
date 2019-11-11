@@ -8,7 +8,7 @@ The FTC control system software has built-in support for two computer vision tec
     - Special Vuforia image targets, known as _VuMarks_, can also be used to encode hidden game information on the field.
 
 2. TensorFlow Lite - [TensorFlow Lite](https://www.tensorflow.org/lite/) is a lightweight version of Google's [TensorFlow](https://www.tensorflow.org) _machine learning_ technology that is designed to run on mobile devices such as an Android smartphone.  
-    - Each season FIRST creates a TensorFlow _inference model_ that can be used to "look" for specific game elements .
+    - Each season FIRST creates a TensorFlow _inference model_ that can be used to "look" for specific game elements.
     - If TensorFlow recognizes an object, it returns location info about the identified object.
     - A robot can use this location information to navigate to the recognized object.
     - Note that in the FTC control system, the TensorFlow software uses the Vuforia software to "grab" images from the camera while it is looking for or tracking game elements. 
