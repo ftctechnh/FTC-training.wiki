@@ -4,7 +4,7 @@ FTC robots have many ways to help them navigate autonomously on the game field. 
 The use of TensorFlow combines several high-impact technologies: vision processing, machine learning, and autonomous navigation.  Awareness of this software can spark further interest and exploration by FTC students as they prepare for future studies and careers in high technology.
 
 ## TensorFlow Introduction
-[TensorFlow Lite](https://www.tensorflow.org/lite/) is a lightweight version of Google's [TensorFlow](https://www.tensorflow.org) _machine learning_ technology that is designed to run on mobile devices such as an Android smartphone. Support for TensorFlow Lite was introduced to FTC in 2018.  For the 2019-2020 FTC game SKYSTONE, a trained _inference model_ was developed to recognize the Stone and Skystone game pieces.
+[TensorFlow Lite](https://www.tensorflow.org/lite/) is a lightweight version of Google's [TensorFlow](https://www.tensorflow.org) _machine learning_ technology that is designed to run on mobile devices such as an Android smartphone. Support for TensorFlow Lite was introduced to FTC in 2018.  For the 2019-2020 FTC game, SKYSTONE, a trained _inference model_ was developed to recognize the Stone and Skystone game pieces.
 
 This Tensorflow inference model has been integrated into the FTC software and can be used to identify and track these game pieces during a match.  The software can report the object’s location and orientation relative to the robot’s camera.  This allows autonomous navigation, an essential element of modern robotics.
 
