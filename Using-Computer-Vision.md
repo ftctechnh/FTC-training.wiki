@@ -23,6 +23,10 @@ Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to
 * Specifically only looks for 2D image targets.
 * Image targets must have a large amount of detail and uniqueness in order to be accurate and useful.
 * Vuforia must see the image target clearly in order to calculate location to the target.
+
+<p align="center">[[/images/Using-Computer-Vision/vuforiaDirectIndirect.jpg]]<p>
+
+
 ### TensorFlow Advantages
 * TensorFlow learns how to recognize target objects, not just specific images.
     - Recognizes objects in spite of different backgrounds.
