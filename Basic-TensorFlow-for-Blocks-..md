@@ -75,7 +75,7 @@ The Camera Monitoring parameter opens a camera preview window on the RC phone, o
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0100-RC-TFOD-preview.png|TFOD preview.]]<p>
 
-A static preview is also available on the DS screen, with the REV Expansion Hub and the REV Control Hub.  To see it, choose the main menu’s Camera Stream when the Op Mode has initialized (but not started).  Touch to refresh the image as needed, and select Camera Stream again to close the preview and continue the Op Mode.  This is described further in the tutorial '[Using an External Webcam with Control Hub](Using-an-External-Webcam-with-Control-Hub)'.
+A static preview is also available on the DS screen, with the REV Expansion Hub and the REV Control Hub.  To see it, choose the main menu’s Camera Stream when the Op Mode has initialized (but not started).  Touch to refresh the image as needed, and select Camera Stream again to close the preview and continue the Op Mode.  This is described further in the tutorial [Using an External Webcam with Control Hub](Using-an-External-Webcam-with-Control-Hub).
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0110-DS-TFOD-preview-half.png|DS TFOD preview.]]<p>
 
