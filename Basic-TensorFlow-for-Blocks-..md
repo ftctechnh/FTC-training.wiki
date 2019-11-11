@@ -1,6 +1,9 @@
 ## Background
-<<<<<<< Updated upstream
-FTC robots have many ways to help them navigate autonomously on the game field.  This tutorial introduces TensorFlow Lite, a software tool that uses artificial intelligence and computer vision processing to track certain game elements on the game field.  A robot can be programmed to use TensorFlow to identify target objects on the field, and to navigate autonomously towards these objects using location information provided by TensorFlow. 
+FTC robots have many ways to autonomously navigate the game field. This tutorial introduces TensorFlow Lite, a software tool that can identify and track certain game elements as 3D objects. TensorFlow Lite uses camera input from Vuforia, a software tool (described in a separate tutorial) that processes 2D camera images.
+
+These two tools combine several high-impact technologies: vision processing, machine learning, and autonomous navigation. Awareness of this software can spark further interest and exploration by FTC students as they prepare for future studies and careers in high technology.
+
+
 =======
 ### What is TensorFlow?
 FTC robots have many ways to help them navigate autonomously on the game field.  This tutorial introduces TensorFlow Lite, a software tool that uses artificial intelligence and computer vision processing to track certain game elements on the game field.  A robot can be programmed to use TensorFlow to identify target objects on the field, and to navigate autonomously towards these objects. 
@@ -346,3 +349,6 @@ Overall, TFOD applies vision processing and machine learning to allow autonomous
 .
 
 <i>Questions, comments and corrections to: westsiderobotics@verizon.net</i>
+
+## Acknowledgements
+Special thanks to [Chris Johannesen](mailto:westsiderobotics@verizon.net) of Westside Robotics for writing this tutorial!
