@@ -1,4 +1,3 @@
-## Introduction
 Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to help their robots navigate autonomously during a match.  The FTC software can "grab" images from a camera and use these images to look for and track objects on the field.  
 
 This tutorial provides information about how you can use the computer vision technology that is included with the FTC control system software:
