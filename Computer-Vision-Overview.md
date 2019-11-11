@@ -38,7 +38,7 @@ The FTC control system software has built-in support for two computer vision tec
 * If TensorFlow recognizes an object in its field of view, it only returns location information on where the target object is within its field of view.
 
 <p align="center">[[/images/Using-Computer-Vision/tfodIndirect.jpg]]<p>
-<p align="center">TensorFlow can recognize the actual objects (and not just 2D image targets).<p>
+<p align="center">TensorFlow can recognize actual objects (and not just 2D image targets).<p>
 
 <p align="center">[[/images/Using-Computer-Vision/tfodDual.jpg]]<p>
 <p align="center">TensorFlow can be taught to distinguish between similar looking objects.<p>
