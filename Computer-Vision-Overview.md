@@ -35,7 +35,7 @@ The FTC control system software has built-in support for two computer vision tec
 * TensorFlow can be taught how to distinguish between similar looking (but still distinct) objects, such as a Stone and a Skystone from the 2019-2020 challenge.
 ### TensorFlow Disadvantages
 * TensorFlow is computationally intensive and has a low detection rate (an estimated 1 to 2 detections per second).
-* If TensorFlow recognizes and object in its field of view, it only returns location information on where the target object is within its field of view.
+* If TensorFlow recognizes an object in its field of view, it only returns location information on where the target object is within its field of view.
 
 <p align="center">[[/images/Using-Computer-Vision/tfodIndirect.jpg]]<p>
 <p align="center">TensorFlow can recognize the actual objects (and not just 2D image targets).<p>
