@@ -1,5 +1,13 @@
 ## Background
+<<<<<<< Updated upstream
 FTC robots have many ways to help them navigate autonomously on the game field.  This tutorial introduces TensorFlow Lite, a software tool that uses artificial intelligence and computer vision processing to track certain game elements on the game field.  A robot can be programmed to use TensorFlow to identify target objects on the field, and to navigate autonomously towards these objects using location information provided by TensorFlow. 
+=======
+### What is TensorFlow?
+FTC robots have many ways to help them navigate autonomously on the game field.  This tutorial introduces TensorFlow Lite, a software tool that uses artificial intelligence and computer vision processing to track certain game elements on the game field.  A robot can be programmed to use TensorFlow to identify target objects on the field, and to navigate autonomously towards these objects. 
+
+The use of TensorFlow combines several high-impact technologies: vision processing, machine learning, and autonomous navigation.  Awareness of this software can spark further interest and exploration by FTC students as they prepare for future studies and careers in high technology.
+
+>>>>>>> Stashed changes
 
 The use of TensorFlow combines several high-impact technologies: vision processing, machine learning, and autonomous navigation.  Awareness of this software can spark further interest and exploration by FTC students as they prepare for future studies and careers in high technology.
 
