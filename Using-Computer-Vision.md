@@ -37,8 +37,10 @@ Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to
 * TensorFlow is computationally intensive and has a low detection rate (an estimated 1 to 2 detections per second).
 * If TensorFlow recognizes and object in its field of view, it only returns location information on where the target object is within its field of view.
 
-<p align="center">[[/images/Using-Computer-Vision/tfodIndirectDual.jpg]]<p>
+<p align="center">[[/images/Using-Computer-Vision/tfodIndirect.jpg]]<p>
 <p align="center">TensorFlow can recognize the actual objects (and not just 2D image targets).<p>
+
+<p align="center">[[/images/Using-Computer-Vision/tfodDual.jpg]]<p>
 <p align="center">TensorFlow can be taught to distinguish between similar looking objects.<p>
 
 ### Which Should I Use?
