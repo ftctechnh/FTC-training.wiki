@@ -20,7 +20,7 @@ The FTC control system software has built-in support for two computer vision tec
 * Very efficient with a fast detection rate (estimated 15 to 20 detections per second).
 * Provides accurate, relative location of robot to target in field coordinates.
 ### Vuforia Disadvantages
-* Specifically only looks for 2D image targets.
+* Only looks for 2D image targets.
 * Image targets must have a large amount of detail and uniqueness in order to be accurate and useful.
 * Vuforia must see the image target clearly in order to calculate location to the target.
 
