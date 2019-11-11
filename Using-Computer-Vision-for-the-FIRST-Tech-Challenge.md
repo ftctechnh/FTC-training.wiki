@@ -34,4 +34,6 @@ Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to
 * If TensorFlow recognizes and object in its field of view, it only returns location information on where the target object is within its field of view.
 
 ### Which Should I Use?
-In the 2019-2020 challenge, for the Skystone game element, with its printed 2D image, Vuforia also can report its relative position and orientation as described in the separate Vuforia tutorial.  To repeat: navigating to a Skystone can be done with either Vuforia alone, or with TensorFlow using Vuforia (as described in **this** tutorial).  The choice of using TensorFlow Lite or Vuforia can depend on the best results based on distance, lighting, accuracy, camera placement and other factors.
+The choice of using TensorFlow Lite or Vuforia can depend on the best results based on distance, lighting, accuracy, camera placement and other factors.
+
+In the 2019-2020 challenge, the Skystone game element can be identified and tracked using either technology.  Vuforia requires that the 2D image target on the face of the Skystone be visible for detection and tracking.  TensorFlow can also recognize Stones in the 2019-2020 challenge in addition to the Skystone elements.
