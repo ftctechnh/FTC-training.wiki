@@ -25,7 +25,7 @@ Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to
 * Vuforia must see the image target clearly in order to calculate location to the target.
 
 <p align="center">[[/images/Using-Computer-Vision/vuforiaDirectIndirect.jpg]]<p>
-
+<p align="center">Vuforia provides accurate location info, but requires a clear view of the image target.<p>
 
 ### TensorFlow Advantages
 * TensorFlow learns how to recognize target objects, not just specific images.
@@ -36,6 +36,10 @@ Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to
 ### TensorFlow Disadvantages
 * TensorFlow is computationally intensive and has a low detection rate (an estimated 1 to 2 detections per second).
 * If TensorFlow recognizes and object in its field of view, it only returns location information on where the target object is within its field of view.
+
+<p align="center">[[/images/Using-Computer-Vision/tfodIndirectDual.jpg]]<p>
+<p align="center">TensorFlow can recognize the actual objects (and not just 2D image targets).<p>
+<p align="center">TensorFlow can be taught to distinguish between similar looking objects.<p>
 
 ### Which Should I Use?
 The choice of using TensorFlow Lite or Vuforia can depend on the best results based on distance, lighting, accuracy, camera placement and other factors.
