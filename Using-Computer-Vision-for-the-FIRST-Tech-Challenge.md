@@ -1,20 +1,19 @@
+## Introduction
 Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision and artificial intelligence/machine learning to help their robots navigate autonomously during a match.  The FTC control system can "grab" images from a camera and use these images to look for and then track or navigate to objects on the field.
 
 The FTC Control system has built-in support for two computer vision/artificial intelligence technologies:
 
 1. TensorFlow Lite - [TensorFlow Lite](https://www.tensorflow.org/lite/) is a lightweight version of Google's [TensorFlow](https://www.tensorflow.org) _machine learning_ technology that is designed to run on mobile devices such as an Android smartphone.  
-    - Support for TensorFlow was introduced with the 2018-2019 Challenge, Rover Ruckus.  
+    - Support for TensorFlow was introduced with the 2018-2019 challenge, Rover Ruckus.  
     - For each season, FIRST creates a TensorFlow _inference model_ that can be used to "look" for specific game elements on the field.
     - If TensorFlow Lite recognizes an object, it will returns relative location about the identified object in its field of view.
     - A robot can use the relative location to navigate to a target object.
-2. Vuforia - 
-
-information about the location of the identified object in its field of view that a robot can use to navigate to the recognized object.
- 
-
-During the autonomous portion of a _FIRST_ Tech Challenge (FTC) match, the robots must perform a series of tasks autonomously
-
-are presented with a series of task
+2. Vuforia - [Vuforia](https://www.ptc.com/en/products/augmented-reality/vuforia) is PTC's _augmented reality_ technology.  For FTC, teams can use Vuforia to identify two-dimensional (2D) _image targets_ and use these targets as reference points for autonomous navigation.
+    - Support for Vuforia was introduced with the 2016-2017 challenge, Velocity Vortex.
+    - For each season, FIRST provides 2D image tagets that can be used as navigational references points on the field.
+    - During the Relic Recovery season, VuMarks (which are special 2D image targets that contain encoded information) were used to provide "hidden" information that robots could use to score additional points.
+    - If Vuforia recognizes an image target, it returns information about the robot's location and orientation with respect to the image target.
+    - A robot can use this information to navigate autonomously on the field.
 
 ## TensorFlow vs Vuforia
 FTC robots also have the option to use another computer vision technology, Vuforia, to aid in autonomous navigation.  [TODO INSERT LINK TO VUFORIA TUTORIAL]. Similar to TensorFlow, Vuforia uses images from a camera to identify targets on the field and provide precise relative location and orientation information to the robot.  However, Vuforia specifically looks for 2D pictures (referred to as _image targets_) when it does its target identification and tracking.  This is slightly different from TensorFlow, which looks for an actual object.  TensorFlow makes _inferences_ (i.e., educated guesses) on what objects in its field of view are target objects.
