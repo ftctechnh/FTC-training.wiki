@@ -37,7 +37,7 @@ The heading ‘Optimized for SKYSTONE’ contains many of the game-specific Bloc
 
  ## Vuforia Initialization
 
-Using TensorFlow requires the background use of Vuforia, because they work together to provide TFOD results.  Vuforia is used to provide camera images which are used by TensorFlow to identify and track target objects.
+Using TensorFlow requires the background use of Vuforia, because they work together to provide TFOD results.
  
 The first section of an Op Mode is called initialization.  These commands are run one time only, when the INIT button is pressed on the Driver Station (DS) phone.   Besides the Telemetry messages, this section has only three actions: <u>initialize</u> Vuforia (specify its settings), <u>initialize</u> TFOD (specify its settings), and <u>activate</u> TFOD (turn it on).  This "init" section ends with the command waitForStart.
 
