@@ -1,5 +1,5 @@
 ## Introduction
-Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to help their robots navigate autonomously during a match.  The FTC Control system has built-in support for two computer vision/artificial intelligence technologies:
+Teams who compete in the _FIRST_ Tech Challenge (FTC) can use computer vision to help their robots navigate autonomously during a match.  The FTC software can "grab" images from a camera and use these images to look for and track objects on the field.  The FTC software has built-in support for two computer vision technologies:
 
 1. TensorFlow Lite - [TensorFlow Lite](https://www.tensorflow.org/lite/) is a lightweight version of Google's [TensorFlow](https://www.tensorflow.org) _machine learning_ technology that is designed to run on mobile devices such as an Android smartphone.  
     - Support for TensorFlow was introduced with the 2018-2019 challenge, Rover Ruckus.  
@@ -24,3 +24,20 @@ Vuforfia is very efficient and has a fast detection rate (an estimated 15 to 20 
 In the 2019-2020 challenge, for the Skystone game element, with its printed 2D image, Vuforia also can report its relative position and orientation as described in the separate Vuforia tutorial.  To repeat: navigating to a Skystone can be done with either Vuforia alone, or with TensorFlow using Vuforia (as described in **this** tutorial).  The choice of using TensorFlow Lite or Vuforia can depend on the best results based on distance, lighting, accuracy, camera placement and other factors.
 
 With or without the Skystone interaction, Vuforia also can be used alone to navigate the overall FTC game field using fixed 2D vision targets throughout the field.  This is described in a separate tutorial called ‘[Basic Vuforia for Blocks](https://github.com/WestsideRobotics/FTC-training/wiki/Basic-Vuforia-for-Blocks-.)’[TODO UPDATE THIS LINK WHEN DOC IS PLAYED IN THE PRODUCTION WIKI LOCATION).
+
+
+Teams who compete in the FIRST Tech Challenge (FTC) can use computer vision and artificial intelligence/machine learning to help their robots navigate autonomously during a match. The FTC control system can "grab" images from a camera and use these images to look for and then track or navigate to objects on the field.
+
+The FTC Control system has built-in support for two computer vision/artificial intelligence technologies:
+
+TensorFlow Lite - TensorFlow Lite is a lightweight version of Google's TensorFlow machine learning technology that is designed to run on mobile devices such as an Android smartphone.
+Support for TensorFlow was introduced with the 2018-2019 challenge, Rover Ruckus.
+For each season, FIRST creates a TensorFlow inference model that can be used to "look" for specific game elements on the field.
+If TensorFlow Lite recognizes an object, it will returns relative location about the identified object in its field of view.
+A robot can use the relative location to navigate to a target object.
+Vuforia - Vuforia is PTC's augmented reality technology. For FTC, teams can use Vuforia to identify two-dimensional (2D) image targets and use these targets as reference points for autonomous navigation.
+Support for Vuforia was introduced with the 2016-2017 challenge, Velocity Vortex.
+For each season, FIRST provides 2D image tagets that can be used as navigational references points on the field.
+During the Relic Recovery season, VuMarks (which are special 2D image targets that contain encoded information) were used to provide "hidden" information that robots could use to score additional points.
+If Vuforia recognizes an image target, it returns information about the robot's location and orientation with respect to the image target.
+A robot can use this information to navigate autonomously on the field.
