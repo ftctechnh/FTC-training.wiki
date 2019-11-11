@@ -4,17 +4,24 @@ FTC robots have many ways to help them navigate autonomously on the game field. 
 The use of TensorFlow combines several high-impact technologies: vision processing, machine learning, and autonomous navigation.  Awareness of this software can spark further interest and exploration by FTC students as they prepare for future studies and careers in high technology.
 
 ## TensorFlow Introduction
-[TensorFlow Lite](https://www.tensorflow.org/lite/) is a lightweight version of Google's [TensorFlow](https://www.tensorflow.org) <u>machine learning</u> technology that is designed to run on mobile devices such as an Android smartphone. Support for TensorFlow Lite was introduced to FTC in 2018.  For the 2019-2020 FTC game SKYSTONE, a trained _inference model_ was developed to recognize the Stone and Skystone game pieces.
+[TensorFlow Lite](https://www.tensorflow.org/lite/) is a lightweight version of Google's [TensorFlow](https://www.tensorflow.org) _machine learning_ technology that is designed to run on mobile devices such as an Android smartphone. Support for TensorFlow Lite was introduced to FTC in 2018.  For the 2019-2020 FTC game SKYSTONE, a trained _inference model_ was developed to recognize the Stone and Skystone game pieces.
 
 This Tensorflow inference model has been integrated into the FTC software and can be used to identify and track these game pieces during a match.  The software can report the object’s location and orientation relative to the robot’s camera.  This allows autonomous navigation, an essential element of modern robotics.
 
 ## TensorFlow vs Vuforia
-For the Skystone with its printed 2D image, Vuforia also can report its relative position and orientation as described in the separate tutorial.  To repeat: navigating to a Skystone can be done with either Vuforia alone, or with TensorFlow using Vuforia (as described in **this** tutorial).  The choice of using TensorFlow Lite or Vuforia can depend on the best results based on distance, lighting, accuracy, camera placement and other factors.
+FTC robots also have the option to use another computer vision technology, Vuforia, to aid in autonomous navigation.  [TODO INSERT LINK TO VUFORIA TUTORIAL]. Similar to TensorFlow, Vuforia uses images from a camera to identify targets on the field and provide precise relative location and orientation information to the robot.  However, Vuforia is specifically looking for 2D pictures (referred to as _image targets_) when it does its target identification and tracking.  This is slightly different from TensorFlow, which is looking for the entire object.
 
-With or without the Skystone interaction, Vuforia also can be used alone to navigate the overall FTC game field using fixed 2D vision targets throughout the field.  This is described in a separate tutorial called ‘[Basic Vuforia for Blocks](https://github.com/WestsideRobotics/FTC-training/wiki/Basic-Vuforia-for-Blocks-.)’.
+Note that in the FTC control system, TensorFlow uses also Vuforia to "grab" images from the camera while it is looking for or tracking game elements. TensorFlow only uses Vuforia to get the camera images.  It does all the object detection and tracking independently, without any other help from the Vuforia software.
+
+For the 2019-2020 challenge, TensorFlow can recognize and track the Stone and Skystone game elements, while Vuforia can recognize and track the 2d sticker or printed image on the face of the Skystone.
+
+Vuforfia is very efficient and has a fast detection rate (an estimated 15 to 20 detections per second) and it provides very accurate localization information, even when only part of the target image is in the camera'a field of view.  TensorFlow is more computational intensive and has a lower detection rate (an estimated 1 to 2 detections per second with the current FTC control system hardware).  However, Vuforia requires that the camera have a clear view of the image target, while TensorFlow can recognize the game elements, even if the image target is not fully visible.
+
+In the 2019-2020 challenge, for the Skystone game element, with its printed 2D image, Vuforia also can report its relative position and orientation as described in the separate Vuforia tutorial.  To repeat: navigating to a Skystone can be done with either Vuforia alone, or with TensorFlow using Vuforia (as described in **this** tutorial).  The choice of using TensorFlow Lite or Vuforia can depend on the best results based on distance, lighting, accuracy, camera placement and other factors.
+
+With or without the Skystone interaction, Vuforia also can be used alone to navigate the overall FTC game field using fixed 2D vision targets throughout the field.  This is described in a separate tutorial called ‘[Basic Vuforia for Blocks](https://github.com/WestsideRobotics/FTC-training/wiki/Basic-Vuforia-for-Blocks-.)’[TODO UPDATE THIS LINK WHEN DOC IS PLAYED IN THE PRODUCTION WIKI LOCATION).
 
 ## Important Note on Phone Compatibility
-
 The TensorFlow Lite technology for object detection works on all FTC approved phones except the ZTE Speed.  TensorFlow Lite requires Android 6.0 (Marshmallow) or higher.  The REV Expansion Hub and REV Control Hub both support using this technology.
 
 For Blocks programmers using an older Android phone that is not running Marshmallow or higher, the TensorFlow Object Detection (TFOD) category of Blocks will automatically be missing from the Blocks design palette.
