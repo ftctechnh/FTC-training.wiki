@@ -31,7 +31,7 @@ Your new Op Mode will appear on the Blocks programming screen, including the Blo
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0030-sample-open-half.png|Sample open.]]<p>
 
-This Op Mode has a simple structure.  The first section of Blocks is the main program, followed by one Function.  A Function is a named collection of Blocks to do a certain task.  This organizes and reduces the size of the main program, making it easier to read and edit.  In Java these functions are called <u>methods</u>.
+This Op Mode has a simple structure.  The first section of Blocks is the main program, followed by one function.  A function is a named collection of Blocks to do a certain task.  This organizes and reduces the size of the main program, making it easier to read and edit.  In Java these functions are called <u>methods</u>.
 
 This program shows various Blocks for basic use of TensorFlow.  Other related Blocks can be found in the TensorFlow Object Detection folder, under the Utilities menu at the left side.
 
