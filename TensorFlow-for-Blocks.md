@@ -11,7 +11,7 @@ This Tensorflow inference model has been integrated into the FTC software and ca
 ## Important Note on Phone Compatibility
 The TensorFlow Lite technology for object detection works on all FTC approved phones except the ZTE Speed.  TensorFlow Lite requires Android 6.0 (Marshmallow) or higher.  The REV Expansion Hub and REV Control Hub both support using this technology.
 
-For Blocks programmers using an older Android phone that is not running Marshmallow or higher, the TensorFlow Object Detection (TFOD) category of Blocks will automatically be missing from the Blocks design palette.
+For Blocks programmers using an older Android phone that is not running Marshmallow or higher, the TensorFlow Object Detection (TFOD) category of Blocks will automatically _be missing_ from the Blocks design palette.
 
 ## Sample Op Mode for Blocks
 
