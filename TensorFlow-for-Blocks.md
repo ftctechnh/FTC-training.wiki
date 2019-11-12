@@ -89,6 +89,27 @@ When an object is identified by TensorFlow, the FTC software can provide 'Left',
 
 This and other information about the detected object can be used to navigate towards the object, such as a Stone or Skystone.  The values are available from the Blocks menu, under the Recognition submenu described above.  This robot driving action is not part of the sample Op Mode, but is described below in "Navigation Example".
 
+## Important Note Regarding Image Orientation
+The system interprets images based on the phone's orientation (Portrait or Landscape) at the time that the TensorFlow object detector was created and initialized. In our example, if you execute the TensorFlowObjectDetection.initialize block while the phone is in Portrait mode, then the images will be processed in Portrait mode.
+
+<p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/tensorflow/images/tfodPortrait.png" width="300"> <img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/tensorflow/images/tfodDSPortrait.png" width="300"><br/>If you initialize the detector in Portrait mode, then the images are processed in Portrait mode.<p>
+
+The "Left" and "Right" values of an object's bounding box correspond to horizontal coordinate values, while the "Top" and "Bottom" values of an object's bounding box correspond to vertical coordinate values.
+
+<p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/tensorflow/images/tfodBoundaries.png" width="300"><br/>The "Left" and "Top" boundaries of a detection box when the image is in Portrait mode.<p>
+
+If you want to use your smartphone in Landscape mode, then make sure that your phone is in Landscape mode when the TensorFlow object detector is initialized.  Landscape mode is preferable for this season's game since it offers a wider field of view so that all three minerals can fit in a single image.
+
+<p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/tensorflow/images/tfodLandscape.png" height="300"><br/>The system can also be run in Landscape mode.<p>
+
+If the phone is in Landscape mode when the object detector is initialized, then the images will be interpreted in Landscape mode.
+
+<p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/tensorflow/images/tfodBoundariesLandscape.png" height="300"><br/>The "Left" and "Top" boundaries of a detection box when the image is in Landscape mode.<p>
+
+Note that Android devices can be locked into Portrait Mode so that the screen image will not rotate even if the phone is held in a Landscape orientation.  If your phone is locked in Portrait Mode, then the TensorFlow object detector will interpret all images as Portrait images.  If you would like to use the phone in Landscape mode, then you need to make sure your phone is set to "Auto-rotate" mode.  In Auto-rotate mode, if the phone is held in a Landscape orientation, then the screen will auto rotate to display the contents in Landscape form.
+
+<p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/tensorflow/images/autorotate.png" width="300"><br/>Auto-rotate must be enabled in order to operate in Landscape mode.<p>
+
 ## TensorFlow Activation
 
 Lastly, in the main program’s initialization section, there remains only the command to activate TensorFlow Object Detection (TFOD).
@@ -185,13 +206,13 @@ This example Op Mode ends by turning off the FTC TFOD software.  When your compe
 
 ## Function displayInfo
 
-This sample Op Mode uses one Function, called 'displayInfo'.  Recall that this Function was given, or <u>passed</u>, a parameter called 'index'.  This contains the counting number of the recognition now being processed by the FOR loop.  This counter is passed to the Function's internal parameter called 'i'.
+This sample Op Mode uses one function, called 'displayInfo'.  Recall that this function was given, or <u>passed</u>, a parameter called 'index'.  This contains the counting number of the recognition now being processed by the FOR loop.  This counter is passed to the function's internal parameter called 'i'.
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0300-displayInfo.png|displayInfo.]]<p>
 
-> **Programming tip:** in Blocks, a Function’s parameters are automatically created as <u>Variables</u>.  This makes its contents available to use inside the function and elsewhere.
+> **Programming tip:** in Blocks, ffunction’s parameters are automatically created as <u>Variables</u>.  This makes its contents available to use inside the function and elsewhere.
   
-This Function only builds Telemetry messages for display on the DS phone.  The first message gives the name of the identified object, using a <u>method</u> called 'Label', in a TFOD class instance called 'Recognition'.  
+This function only builds Telemetry messages for display on the DS phone.  The first message gives the name of the identified object, using a <u>method</u> called 'Label', in a TFOD class instance called 'Recognition'.  
  
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0310-recognition-label.png|recognition label.]]<p>
 
