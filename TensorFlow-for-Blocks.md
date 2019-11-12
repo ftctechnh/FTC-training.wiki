@@ -104,7 +104,7 @@ The system interprets images based on the phone's orientation (Portrait or Lands
 
 The "Left" and "Right" values of an object's bounding box correspond to horizontal coordinate values, while the "Top" and "Bottom" values of an object's bounding box correspond to vertical coordinate values.
 
-<p align="center"><img src="/images/Using-Computer-Vision/TensorFlow-for-BlockstfodBoundaries.png" width="300"><br/>The "Left" and "Top" boundaries of a detection box when the image is in Portrait mode.<p>
+<p align="center"><img src="/images/Using-Computer-Vision/TensorFlow-for-Blocks/tfodBoundaries.png" width="300"><br/>The "Left" and "Top" boundaries of a detection box when the image is in Portrait mode.<p>
 
 If you want to use your smartphone in Landscape mode, then make sure that your phone is in Landscape mode when the TensorFlow object detector is initialized.  Landscape mode is preferable for this season's game since it offers a wider field of view so that all three minerals can fit in a single image.
 
