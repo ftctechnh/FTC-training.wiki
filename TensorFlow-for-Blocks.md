@@ -365,4 +365,4 @@ Overall, TFOD applies vision processing and machine learning to allow autonomous
 <i>Questions, comments and corrections to: westsiderobotics@verizon.net</i>
 
 ## Acknowledgements
-A special Thank You! is in order for [Mr. Chris Johannesen](mailto://westsiderobotics@verizon.net) of Westside Robotics (Los Angeles) for putting together this tutorial.  Thanks Chris!
+A special Thank You! is in order for [Mr. Chris Johannesen](mailto:westsiderobotics@verizon.net) of Westside Robotics (Los Angeles) for putting together this tutorial.  Thanks Chris!
