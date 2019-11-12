@@ -73,7 +73,9 @@ The next Block initializes the TFOD software.
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0070-TFOD-initialize.png|TFOD initialize.]]<p>
 
-The key setting is Confidence, the minimum level of certainty required to declare that a <u>trained object</u> has been recognized in the camera's field of view.  A higher value (but under 100%) causes the software to be more selective in identifying a trained object, either a Stone or a Skystone for the 2019-2020 FTC game.  Teams should adjust this parameter for a good result based on distance, angle, lighting, surrounding objects, and other factors.
+The key setting is the minimum Confidence, the minimum level of certainty required to declare that a <u>trained object</u> has been recognized in the camera's field of view.  A higher value (but under 100%) causes the software to be more selective in identifying a trained object, either a Stone or a Skystone for the 2019-2020 FTC game.  Teams should adjust this parameter for a good result based on distance, angle, lighting, surrounding objects, and other factors.
+
+Note that for the 2019-2020 FTC Game, people have reported that using a lower confidence threshold (on the order of 50% or so) results more accurate detections when the game elements (Stones and Skystones) are placed side-by-side.
 
 The Object Tracker parameter set to <i>true</i> means the software will use an object tracker in addition to the TensorFlow interpreter, to keep track of the on-screen locations of detected objects. The object tracker <u>interpolates</u> object recognitions for results that are smoother than using only the TensorFlow interpreter.
 
