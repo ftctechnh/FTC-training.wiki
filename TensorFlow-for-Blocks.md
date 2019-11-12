@@ -17,13 +17,17 @@ For Blocks programmers using an older Android phone that is not running Marshmal
 
 This tutorial describes the Op Modes provided in the FTC Blocks sample menu for TensorFlow Object Detection (TFOD).
 
-On a laptop connected via Wifi to the Robot Controller (RC) phone or REV Control Hub, at the Blocks screen, click Create New Op Mode.  Type a name for your example program, and choose the appropriate TensorFlow sample.  If using the **RC phone’s camera**, choose the first Sample shown below.  If using a **webcam**, with REV Expansion Hub or REV Control Hub, choose the second Sample.  Then click OK to enter the programming screen.
+On a laptop connected via Wifi to the Robot Controller (RC) phone or REV Control Hub, at the Blocks screen, click Create New Op Mode.  Type a name for your example program, and choose the appropriate TensorFlow sample.  If using the **RC phone’s camera**, choose the first Sample shown below.  
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0010-create-sample.png|Create sample.]]<p>
 
+If using a **webcam**, with REV Expansion Hub or REV Control Hub, choose the second Sample.  
+
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0020-create-sample-webcam.png|Create webcam sample.]]<p>
 
- Your new Op Mode will appear on the Blocks programming screen, including the Blocks needed for TensorFlow Object Detection (TFOD).
+Then click OK to enter the programming screen.
+
+Your new Op Mode will appear on the Blocks programming screen, including the Blocks needed for TensorFlow Object Detection (TFOD).
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/TFOD%20Blocks%20tutorial%20images/0030-sample-open-half.png|Sample open.]]<p>
 
