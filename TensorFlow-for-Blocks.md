@@ -53,7 +53,7 @@ When using the **RC phone camera**, the FTC Vuforia software has 11 available se
 
 This example uses the phone’s BACK camera, requiring the phone to be rotated -90 degrees about its long Y axis.  For this sample Op Mode, the RC phone is used in Landscape mode.
 
-**Important Note:** Although the phone rotation values are important if you are planning to use the Vuforia software for image detection and tracking, these rotation values are not used by the TensorFlow software.  TensorFlow only uses the Vuforia software to provide the stream of camera images.  When using TensorFlow, it is more important that when you initialize the TensorFlow library, the camera is oriented in the mode (portrait or landscape) that you want to use during your op mode run (see the section entitled Important Note Regarding Image Orientation below).
+**Important Note:** Although the phone rotation values are important if you are planning to use the Vuforia software for image detection and tracking, these rotation values are not used by the TensorFlow software.  TensorFlow only uses the Vuforia software to provide the stream of camera images.  When using TensorFlow, it is more important that when you initialize the TensorFlow library, the camera is oriented in the mode (portrait or landscape) that you want to use during your op mode run (see the section entitled [Important Note Regarding Image Orientation below](TensorFlow-for-Blocks#important-note-regarding-image-orientation)).
 
 When using a **webcam**, Vuforia has 12 available settings.  The RC cameraDirection setting is replaced with two others related to the webcam: its configured name, and an optional calibration filename.
 
