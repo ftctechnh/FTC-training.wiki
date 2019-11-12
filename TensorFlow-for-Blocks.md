@@ -128,8 +128,6 @@ This starts the TensorFlow software and opens or enables the Monitoring images i
 
 The video and static previews both show TensorFlow data superimposed on the image, including any boundary boxes and labels for recognized objects.  The colors of the boxes, dots and squiggly lines are not relevant for FTC interpretation.
 
-At this point in the Op Mode, it is not required for TFOD to recognize a trained object.  This can happen in the 'run' section, after the Start button has been pressed.
-
 ## Run Section
 
 The ‘run’ section begins when the Start button (large arrow icon) is pressed on the DS phone.
