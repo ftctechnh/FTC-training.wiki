@@ -362,6 +362,7 @@ This example showed how to navigate by using several pieces of information gener
 
 Overall, TFOD applies vision processing and machine learning to allow autonomous navigation relative to trained objects.  If the field position of the recognized object is known, TFOD can also help with general navigation, not relying only on the robot's frame of reference.
 
-.
-
 <i>Questions, comments and corrections to: westsiderobotics@verizon.net</i>
+
+## Acknowledgements
+A special Thank You! is in order for [Mr. Chris Johannesen[(westsiderobotics@verizon.net) of Westside Robotics (Los Angeles) for putting together this tutorial.  Thanks Chris!
