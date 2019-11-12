@@ -106,7 +106,7 @@ The "Left" and "Right" values of an object's bounding box correspond to horizont
 
 <p align="center">[[/images/Using-Computer-Vision/TensorFlow-for-Blocks/tfodBoundaries.png]]<br/>The "Left" and "Top" boundaries of a detection box when the image is in Portrait mode.<p>
 
-If you want to use your smartphone in Landscape mode, then make sure that your phone is in Landscape mode when the TensorFlow object detector is initialized.  Landscape mode is preferable for this season's game since it offers a wider field of view so that all three minerals can fit in a single image.
+If you want to use your smartphone in Landscape mode, then make sure that your phone is in Landscape mode when the TensorFlow object detector is initialized.
 
 <p align="center">[[/images/Using-Computer-Vision/TensorFlow-for-Blocks/tfodLandscape.png]]<br/>The system can also be run in Landscape mode.<p>
 
@@ -115,6 +115,8 @@ If the phone is in Landscape mode when the object detector is initialized, then 
 <p align="center">[[/images/Using-Computer-Vision/TensorFlow-for-Blocks/tfodBoundariesLandscape.png]]<br/>The "Left" and "Top" boundaries of a detection box when the image is in Landscape mode.<p>
 
 Note that Android devices can be locked into Portrait Mode so that the screen image will not rotate even if the phone is held in a Landscape orientation.  If your phone is locked in Portrait Mode, then the TensorFlow object detector will interpret all images as Portrait images.  If you would like to use the phone in Landscape mode, then you need to make sure your phone is set to "Auto-rotate" mode.  In Auto-rotate mode, if the phone is held in a Landscape orientation, then the screen will auto rotate to display the contents in Landscape form.
+
+For webcam users, the images should be provided in landscape mode.
 
 <p align="center">[[/images/Using-Computer-Vision/TensorFlow-for-Blocks/autorotate.png]]<br/>Auto-rotate must be enabled in order to operate in Landscape mode.<p>
 
