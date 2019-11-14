@@ -7,19 +7,19 @@ These two tools combine several high-impact technologies: vision processing, mac
 
 ## Vuforia introduction
 
-Vuforia is a collection of vision-processing software programs from PTC.  Vuforia has been available to FTC students since 2016.  Each season, the FTC app is pre-loaded with game images that will appear on the field.  For an image in a known location, the software can report the robot’s location on the game field in an absolute or <u>global</u> frame of reference.
+[Vuforia](https://www.ptc.com/en/products/augmented-reality/vuforia) is [PTC's](https://www.ptc.com/) augmented reality (AR) technology that includes image detection and image tracking capabilities.  Vuforia has been available to FTC students since 2016.  Each season, the FTC software is pre-loaded with 2D image targets that are placed in well-defined locations on the game field.  Using Vuforia, if a robot "sees" one of these image targets, the robot can determine its location on the game field in an absolute or <u>global</u> frame of reference.
 
 <p align="center">
 [[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/Vuforia%20Blocks%20tutorial%20images/VF003-field-axes-text.png|Field axes.]]<br><sub><i>Image credit: Phil Malone</i></sub></p>
 
-For the 2019-2020 SKYSTONE season, the 13 pre-loaded images are:
+For the 2019-2020 SKYSTONE season, the 13 pre-loaded image targets are:
 - 8 pictures (8.5 x 11 inches) on the field perimeter, 2 per wall
 - 4 pictures (10 x 2 inches) on the narrow vertical pillars of the Skybridge
-- 1 picture (4 x 7 inches) on the side of each Skystone (2 per Alliance)
+- 1 picture (4 x 7 inches) on one side of each Skystone (2 per Alliance)
  
 Most of these pictures remain in a fixed location, allowing a team’s Op Mode to read and process data on the robot’s global field location and orientation.  This allows autonomous navigation, an essential element of modern robotics.
  
-For the image on the Skystone, which can move on the field, Vuforia reports the robot’s location and orientation relative to the Skystone.  This can allow approach and retrieval.  This can also be done with TensorFlow Lite, described in a separate tutorial called [Basic TensorFlow for Blocks](https://github.com/WestsideRobotics/FTC-training/wiki/Basic-TensorFlow-for-Blocks-.).
+For the image on the Skystone, which can move on the field, Vuforia reports the robot’s location and orientation relative to the Skystone.  This can allow approach and retrieval.  Note that Google's TensorFlow technology can also be used to locate and navigate to Skystone game elements, as described in a separate tutorial called [TensorFlow for Blocks](TensorFlow-for-Blocks).
 
 ## Blocks and Java samples
 
