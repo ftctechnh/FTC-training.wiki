@@ -206,7 +206,7 @@ The FTC software’s global frame of reference is defined from the viewpoint of 
 
 <p align="center">[[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/Vuforia%20Blocks%20tutorial%20images/VF100-field-axes-text.png|Field axes.]]<br><sub><i>Image credit: Phil Malone</i></sub>
 
-Positive Z extends upwards from the foam tile surface.  Rotation about each axis follows the right-hand rule, namely clockwise when looking in the positive direction.  Z-Angle begins at 0 degrees on the positive X axis.
+Positive Z extends upwards from the foam tile surface.  Rotation about each axis follows the right-hand rule, namely clockwise when looking in the positive direction.  Z-Angle begins at 0 degrees on the positive X axis.  In the image shown above, if you were floating over the field looking from a "birds eye" video down onto the field (in the negative Z direction) the positive Z-Angle direction is in the counterclockwise direction with 0 degrees coinciding with the +X axis, and 90 degrees coinciding with the +Y axis.
 
 Try this on an FTC SKYSTONE game field.  An RC phone in Portrait mode can be tested loose or mounted on a robot.  From a low place inside the perimeter, point the phone’s camera or webcam at a fixed target image (perimeter or Skybridge).  Initialize the sample Op Mode, and use the RC video feed to confirm Vuforia’s recognition (3 colored local axes on the picture).
 
