@@ -37,6 +37,15 @@ ConceptVuforiaSkyStoneNavigationWebcam.java
 
 The Java samples are much more detailed, revealing the underlying programming to manage the Vuforia software and to transform the picture location to a global field location.  Before working with that code, Java programmers may benefit from reading this Blocks tutorial and testing the Blocks Op Mode on a game field.  The Java sample programs are well documented with clear, detailed comments.
 
+## Op Mode Logic
+The Blocks and the Java sample op modes share the same programming logic.  Before looking at the details of the sample op modes, it is helpful to step back and get a "big picture" view on what the Vuforia op modes do:
+
+* Initialize the Vuforia software (including specifying the location and orientation of the phone on the robot).
+* Activate the Vuforia software (i.e., begin "looking" for known 2D image targets).
+* Loop while the op mode is still active
+     - Check to see if any image targets have been detected in the camera's current field of view
+     - If so, extract and display location (X, Y, and Z coordinates) and orientation (rotation about the Z axis) information for the robot
+ 
 ## Setting up for Vuforia
 
 On a laptop connected via Wifi to the RC phone or REV Control Hub, at the Blocks screen, click Create New Op Mode.  Type a name for your example program, and choose the appropriate Vuforia sample.  If using the **RC phone’s camera**, choose the first Sample shown below.  If using a **webcam**, with REV Expansion Hub or REV Control Hub, choose the second Sample.  Then click OK to enter the programming screen.
