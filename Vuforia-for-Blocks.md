@@ -25,15 +25,15 @@ For the image on the Skystone, which can move on the field, Vuforia reports the 
 
 This tutorial describes the Op Modes provided in the FTC Blocks sample menu:
 
-ConceptVuforiaNavSkystone.blk<br>
+_ConceptVuforiaNavSkystone.blk_<br>
 <u>and</u><br>
-ConceptVuforiaNavSkystoneWebcam.blk
+_ConceptVuforiaNavSkystoneWebcam.blk_
 
 Java samples are also available in OnBot Java and Android Studio:
 
-ConceptVuforiaSkyStoneNavigation.java<br>
+_ConceptVuforiaSkyStoneNavigation.java_<br>
 <u>and</u><br>
-ConceptVuforiaSkyStoneNavigationWebcam.java
+_ConceptVuforiaSkyStoneNavigationWebcam.java_
 
 The Java samples are much more detailed, revealing the underlying programming to manage the Vuforia software and to transform the picture location to a global field location.  Before working with that code, Java programmers may benefit from reading this Blocks tutorial and testing the Blocks Op Mode on a game field.  The Java sample programs are well documented with clear, detailed comments.
 
@@ -48,15 +48,17 @@ The Blocks and the Java sample op modes share the same programming logic.  Befor
  
 ## Setting up for Vuforia
 
-On a laptop connected via Wifi to the RC phone or REV Control Hub, at the Blocks screen, click Create New Op Mode.  Type a name for your example program, and choose the appropriate Vuforia sample.  If using the **RC phone’s camera**, choose the first Sample shown below.  If using a **webcam**, with REV Expansion Hub or REV Control Hub, choose the second Sample.  Then click OK to enter the programming screen.
+On a laptop connected via Wifi to the RC phone or REV Control Hub, at the Blocks screen, click Create New Op Mode.  Type a name for your example program, and choose the appropriate Vuforia sample.  If using the **RC phone’s camera**, choose the first Sample shown below.
 
 <p align="center">
 [[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/Vuforia%20Blocks%20tutorial%20images/VF005-create-new-op-mode.png|Sample.]]</p>
 
+If using a **webcam**, with REV Expansion Hub or REV Control Hub, choose the second Sample.  Then click OK to enter the programming screen.
+
 <p align="center">
 [[https://github.com/WestsideRobotics/FTC-training/blob/master/doc/media/Vuforia%20Blocks%20tutorial%20images/VF006-create-new-op-mode-webcam.png|Webcam sample.]]</p>
 
-This Op Mode may appear long, but has a simple structure.  The first section of Blocks is the main program, followed by four shorter Functions.  A Function is a named collection of Blocks to do a certain task.  This organizes and reduces the size of the main program, making it easier to read and edit.  In Java these functions are called <u>methods</u>.
+This Op Mode may appear long, but has a simple structure.  The first section of Blocks is the main program, followed by four shorter functions.  A function is a named collection of Blocks to do a certain task.  This organizes and reduces the size of the main program, making it easier to read and edit.  In Java these functions are called <u>methods</u>.
 
 This program shows various Blocks for basic use of Vuforia.  Other related Blocks can be found in the Vuforia folder, under the Utilities menu at the left side.  ‘Optimized for SKYSTONE’ contains many of the game-specific Blocks in this sample.  The other headings have a full suite of Vuforia commands for broader, advanced use.
 
