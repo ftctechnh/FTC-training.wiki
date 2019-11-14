@@ -230,7 +230,7 @@ That TFOD method uses a multi-element parameter (coincidentally) called 'recogni
 
 The next message gives the pixel coordinates of the left edge (X value) and top edge (Y value) of the bounding box around the identified object.
 
-<p align="center">[/images/Using-Computer-Vision/TensorFlow-for-Blocks/0320-recognition-left-top.png|recognition left top.]]<p>
+<p align="center">[[/images/Using-Computer-Vision/TensorFlow-for-Blocks/0320-recognition-left-top.png|recognition left top.]]<p>
 
 The method 'Left' extracts or <u>gets</u> the left edge value from the current recognition data.  The method 'Top' gets the top edge value.
 
