@@ -218,7 +218,7 @@ This sample Op Mode uses one function, called 'displayInfo'.  Recall that this f
 
 <p align="center">[[/images/Using-Computer-Vision/TensorFlow-for-Blocks/0300-displayInfo.png|displayInfo.]]<p>
 
-> **Programming tip:** in Blocks, ffunction’s parameters are automatically created as <u>Variables</u>.  This makes its contents available to use inside the function and elsewhere.
+> **Programming tip:** in Blocks, function’s parameters are automatically created as <u>Variables</u>.  This makes its contents available to use inside the function and elsewhere.
   
 This function only builds Telemetry messages for display on the DS phone.  The first message gives the name of the identified object, using a <u>method</u> called 'Label', in a TFOD class instance called 'Recognition'.  
  
